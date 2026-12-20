@@ -1,0 +1,38 @@
+# ORVANTA Code Owners
+# Reviews from listed code owners are requested automatically on PRs.
+
+# Default Repository Maintainer
+* @HxrshTheDev
+
+# Python Agent Brain, Intent Router, Capabilities & Inference Policy
+/agent/src/skydive_agent/ @HxrshTheDev
+/tests/ @HxrshTheDev
+
+# Vendored OpenJarvis Runtime & Bridge
+/agent/src/openjarvis/ @HxrshTheDev
+/agent/src/skydive_agent/openjarvis_bridge/ @HxrshTheDev
+
+# Browser Session & CDP Integration
+/agent/src/skydive_agent/browser_session.py @HxrshTheDev
+/agent/src/skydive_agent/browser_support.py @HxrshTheDev
+/agent/src/skydive_agent/capabilities/browser.py @HxrshTheDev
+
+# Declarative Skills Ecosystem
+/agent/src/skydive_agent/skills_system/ @HxrshTheDev
+/agent/src/skydive_agent/builtin_skills/ @HxrshTheDev
+
+# Rust Desktop Host (Tauri v2, Credential Manager, KillSwitch Hook)
+/app/desktop/ @HxrshTheDev
+
+# React + TypeScript Frontend
+/app/frontend/ @HxrshTheDev
+
+# Security Controls, Gate, Egress, KillSwitch & Policy
+/agent/src/skydive_agent/safety/ @HxrshTheDev
+/agent/src/skydive_agent/action_protocol.py @HxrshTheDev
+/agent/src/skydive_agent/inference_policy.py @HxrshTheDev
+/SECURITY.md @HxrshTheDev
+
+# GitHub Workflows, Packaging & Releases
+/.github/ @HxrshTheDev
+/scripts/ @HxrshTheDev

@@ -1,0 +1,44 @@
+name: Feature Request
+description: Propose a new capability, improvement, or workflow enhancement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: What limitation or workflow gap does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposed_capability
+    attributes:
+      label: Proposed Capability
+      description: Clear description of what ORVANTA should support.
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Real-World Use Case
+      description: How would a Windows desktop user invoke and verify this?
+    validations:
+      required: true
+  - type: textarea
+    id: potential_implementation
+    attributes:
+      label: Potential Implementation & Safety Considerations
+      description: Which subsystem (`capabilities/`, `intent_router.py`, `app/desktop/`, `app/frontend/`) would change, and what `SafetyGate` permissions/confirmations apply?
+  - type: textarea
+    id: expected_benefit
+    attributes:
+      label: Expected Benefit
+    validations:
+      required: true
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Architectural Checks
+      options:
+        - label: Works deterministically without forcing cloud AI in Local Mode
+        - label: Passes through UnifiedActionPipeline and SafetyGate

@@ -1,0 +1,54 @@
+name: New Declarative Skill Proposal
+description: Propose a new declarative desktop skill or built-in capability pack
+title: "[Skill]: "
+labels: ["enhancement", "help wanted"]
+body:
+  - type: input
+    id: skill_name
+    attributes:
+      label: Skill Name & ID
+      description: Lowercase skill identifier matching `[a-z][a-z0-9_-]*` and display name
+      placeholder: "e.g. window_tiling / Window Tiling"
+    validations:
+      required: true
+  - type: textarea
+    id: supported_commands
+    attributes:
+      label: Supported Commands & Phrasing Variants
+      description: List deterministic phrases and examples (do not rely on fuzzy matching for destructive actions).
+      placeholder: |
+        - snap active window left
+        - snap active window right
+    validations:
+      required: true
+  - type: textarea
+    id: required_capabilities
+    attributes:
+      label: Required Capabilities
+      description: Existing `CapabilityRegistry` IDs used, or new capability IDs to register cleanly.
+    validations:
+      required: true
+  - type: textarea
+    id: permission_requirements
+    attributes:
+      label: Permission & Confirmation Requirements
+      description: Declared scopes (`desktop:observe`, `desktop:open`, `desktop:act`, `browser:launch`, `fs:read`, `fs:write`) and whether confirmation is required.
+    validations:
+      required: true
+  - type: dropdown
+    id: offline_support
+    attributes:
+      label: Offline Requirements
+      options:
+        - Fully offline (zero network or cloud AI required)
+        - Network required for navigation/results only (zero AI keys required)
+        - Requires optional AI reasoning in Hybrid/OpenJarvis mode
+    validations:
+      required: true
+  - type: textarea
+    id: proposed_tests
+    attributes:
+      label: Proposed Automated & Interactive Tests
+      description: Unit tests (parser, schema validation, permission denials, failure states) and live Windows verification steps.
+    validations:
+      required: true

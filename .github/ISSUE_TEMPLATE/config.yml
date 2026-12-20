@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability Disclosure
+    url: https://github.com/HxrshTheDev/orvanta-desktop/security/advisories/new
+    about: Please report security vulnerabilities privately — do NOT open public bug reports with exploits or exposed credentials.
+  - name: Setup & Support Questions
+    url: https://github.com/HxrshTheDev/orvanta-desktop/blob/main/SUPPORT.md
+    about: Read SUPPORT.md and run .\scripts\doctor.ps1 before opening an issue.

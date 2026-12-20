@@ -1,0 +1,70 @@
+name: Bug Report
+description: Report a reproducible bug in ORVANTA Desktop
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve ORVANTA. Please ensure all API keys, tokens, and personal usernames/paths are redacted before submitting logs.
+  - type: input
+    id: orvanta_version
+    attributes:
+      label: ORVANTA Version / Commit
+      description: Release version or git commit SHA (`git rev-parse --short HEAD`)
+      placeholder: "e.g. 0.1.0 / 7eeffd9"
+    validations:
+      required: true
+  - type: input
+    id: windows_version
+    attributes:
+      label: Windows Version
+      description: Output from `winver` or `scripts\doctor.ps1` (`windows_version`)
+      placeholder: "e.g. Windows 11 Pro 24H2 (Build 26100)"
+    validations:
+      required: true
+  - type: dropdown
+    id: subsystem
+    attributes:
+      label: Relevant Subsystem
+      options:
+        - Capabilities & Intent Router (Local Mode)
+        - Browser Session & CDP / UIA
+        - Windows UI Automation & Scrolling
+        - Declarative Skills System
+        - Voice (PTT / STT / Windows SAPI5 TTS)
+        - Tauri Rust Host / Tray / Global Hotkeys
+        - React Frontend UI
+        - OpenJarvis Orchestration / Memory / Traces
+        - Portable Build / NSIS / MSI Installer
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: repro_steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Set execution mode to...
+        2. Run command...
+        3. Observe...
+    validations:
+      required: true
+  - type: textarea
+    id: expected_result
+    attributes:
+      label: Expected Result
+    validations:
+      required: true
+  - type: textarea
+    id: actual_result
+    attributes:
+      label: Actual Result
+    validations:
+      required: true
+  - type: textarea
+    id: sanitized_logs
+    attributes:
+      label: Sanitized Logs & Doctor Output
+      description: Paste output from `.\scripts\doctor.ps1` (never include API keys, passwords, Bearer tokens, or cookies).
+      render: text
