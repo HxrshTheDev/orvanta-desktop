@@ -1,0 +1,23 @@
+# Default Skydive Agent Configuration (non-secret settings only)
+provider = "fake:demo"
+decider = "local"
+stt = "parakeet:v3"
+stt_language = "en"
+confirmations = true
+max_turns = 15
+fps = 2.0
+max_edge = 1280
+display = 0
+
+[base_urls]
+nvidia = "https://integrate.api.nvidia.com/v1"
+openrouter = "https://openrouter.ai/api/v1"
+openai-compatible = "http://localhost:8000/v1"
+ollama = "http://localhost:11434/v1"
+lmstudio = "http://localhost:1234/v1"
+
+# Desktop routing, OpenJarvis, and isolated memory/trace toggles are stored in:
+#   %APPDATA%\Skydive\settings.json
+# Keys: openjarvis_enabled, agent_profile ("skydive" | "local" | "hybrid" |
+# "openjarvis:orchestrator" | "openjarvis:react" | "openjarvis:simple"),
+# openjarvis_memory_enabled, openjarvis_traces_enabled.

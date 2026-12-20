@@ -1,0 +1,36 @@
+{
+  "commands": [
+    {
+      "phrase": "open notepad",
+      "capability_id": "app.open",
+      "params": {"app": "notepad"},
+      "description": "Launch Windows Notepad",
+      "examples": ["open notepad", "launch notepad"]
+    },
+    {
+      "phrase": "show desktop",
+      "capability_id": "window.show_desktop",
+      "description": "Toggle desktop view (Win+D)",
+      "examples": ["show desktop"]
+    },
+    {
+      "phrase": "list open windows",
+      "capability_id": "app.list_running",
+      "description": "List running desktop windows",
+      "examples": ["list open windows", "list running apps"]
+    },
+    {
+      "phrase": "scroll down",
+      "capability_id": "scroll.direction",
+      "params": {"direction": "down"},
+      "description": "Scroll down inside the active window",
+      "examples": ["scroll down", "scroll down 2 screens"]
+    },
+    {
+      "phrase": "observe desktop",
+      "capability_id": "uia.observe",
+      "description": "Inspect accessible UI controls in foreground app",
+      "examples": ["observe desktop", "find buttons"]
+    }
+  ]
+}

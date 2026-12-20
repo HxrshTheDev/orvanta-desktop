@@ -1,0 +1,18 @@
+{
+  "workflows": [
+    {
+      "workflow_id": "search_ai_chrome",
+      "name": "Search AI in Chrome",
+      "description": "Search Google for Artificial Intelligence in Google Chrome",
+      "activation_phrases": ["run browser demo search"],
+      "steps": [
+        {
+          "capability_id": "browser.search",
+          "params": {"browser": "chrome", "query": "Artificial Intelligence"},
+          "description": "Search AI in Chrome",
+          "requires_network": true
+        }
+      ]
+    }
+  ]
+}

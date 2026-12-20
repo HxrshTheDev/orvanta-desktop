@@ -1,0 +1,22 @@
+{
+  "workflows": [
+    {
+      "workflow_id": "inspect_downloads",
+      "name": "Inspect Downloads & Duplicates",
+      "description": "List Downloads contents and check for duplicate filenames safely",
+      "activation_phrases": ["inspect downloads"],
+      "steps": [
+        {
+          "capability_id": "fs.list",
+          "params": {"path": "downloads", "sort_by": "date"},
+          "description": "List Downloads by modified date"
+        },
+        {
+          "capability_id": "fs.find_duplicates",
+          "params": {"path": "downloads"},
+          "description": "Check Downloads for duplicate filenames"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "commands": [
+    {
+      "phrase": "open new tab",
+      "capability_id": "browser.new_tab",
+      "description": "Open a new browser tab",
+      "examples": ["new tab", "open new tab"]
+    },
+    {
+      "phrase": "refresh page",
+      "capability_id": "browser.refresh",
+      "description": "Reload active page",
+      "examples": ["refresh page", "reload page"]
+    },
+    {
+      "phrase": "next tab",
+      "capability_id": "browser.next_tab",
+      "description": "Switch to next browser tab",
+      "examples": ["next tab", "switch to next tab"]
+    },
+    {
+      "phrase": "previous tab",
+      "capability_id": "browser.prev_tab",
+      "description": "Switch to previous browser tab",
+      "examples": ["previous tab"]
+    },
+    {
+      "phrase": "view bookmarks",
+      "capability_id": "browser.bookmarks_view",
+      "description": "Open browser bookmark manager",
+      "examples": ["view bookmarks"]
+    },
+    {
+      "phrase": "open browser downloads",
+      "capability_id": "browser.downloads_open",
+      "description": "Show downloads tab in browser",
+      "examples": ["open browser downloads"]
+    }
+  ]
+}

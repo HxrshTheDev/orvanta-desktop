@@ -1,0 +1,45 @@
+{
+  "skill_id": "filesystem",
+  "name": "Safe Filesystem & Downloads",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "description": "Create/read/write/copy/move/delete/search user files and folders with traversal blocking, protected-dir guards, and Download organization.",
+  "activation_phrases": [
+    "open downloads",
+    "open desktop",
+    "create folder",
+    "list files",
+    "organize downloads"
+  ],
+  "required_capabilities": [
+    "fs.open_known_folder",
+    "fs.open_path",
+    "fs.mkdir",
+    "fs.create_file",
+    "fs.append_file",
+    "fs.read_file",
+    "fs.list",
+    "fs.rename",
+    "fs.copy",
+    "fs.move",
+    "fs.delete",
+    "fs.search",
+    "fs.properties",
+    "fs.organize_downloads",
+    "fs.find_duplicates",
+    "fs.recent_files"
+  ],
+  "required_dependencies": [],
+  "permissions": [
+    "desktop:open",
+    "fs:read",
+    "fs:write"
+  ],
+  "requires_confirmation": false,
+  "offline_available": true,
+  "supported_apps": [
+    "File Explorer"
+  ],
+  "author": "Skydive",
+  "license": "Apache-2.0"
+}

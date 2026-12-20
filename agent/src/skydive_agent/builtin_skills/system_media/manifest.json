@@ -1,0 +1,48 @@
+{
+  "skill_id": "system_media",
+  "name": "System Utilities, Clipboard & Media",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "description": "System status (CPU/RAM/disk/battery/network/time), Settings/Task Manager, screenshots, opt-in clipboard, and Windows media playback keys.",
+  "activation_phrases": [
+    "show system information",
+    "take screenshot",
+    "volume up",
+    "mute audio",
+    "pause media"
+  ],
+  "required_capabilities": [
+    "sys.info",
+    "sys.open_settings",
+    "sys.open_task_manager",
+    "sys.open_device_manager",
+    "sys.open_control_panel",
+    "sys.processes",
+    "sys.lock",
+    "sys.volume",
+    "sys.screenshot",
+    "clipboard.copy_text",
+    "clipboard.copy_selection",
+    "clipboard.paste",
+    "clipboard.read",
+    "clipboard.clear",
+    "clipboard.format",
+    "media.control",
+    "media.sound_settings"
+  ],
+  "required_dependencies": [],
+  "permissions": [
+    "desktop:observe",
+    "desktop:open",
+    "desktop:act"
+  ],
+  "requires_confirmation": false,
+  "offline_available": true,
+  "supported_apps": [
+    "Windows Settings",
+    "Task Manager",
+    "Control Panel"
+  ],
+  "author": "Skydive",
+  "license": "Apache-2.0"
+}

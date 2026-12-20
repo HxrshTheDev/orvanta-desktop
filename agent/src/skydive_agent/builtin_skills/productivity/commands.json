@@ -1,0 +1,18 @@
+{
+  "commands": [
+    {
+      "phrase": "open notepad and calculator",
+      "capability_id": "productivity.open_apps",
+      "params": {"apps": ["notepad", "calculator"]},
+      "description": "Open Notepad and Calculator together",
+      "examples": ["open notepad and calculator"]
+    },
+    {
+      "phrase": "open workspace",
+      "capability_id": "productivity.workspace",
+      "params": {"name": "default"},
+      "description": "Open predefined local workspace preset",
+      "examples": ["open workspace default"]
+    }
+  ]
+}

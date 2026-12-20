@@ -1,0 +1,32 @@
+{
+  "commands": [
+    {
+      "phrase": "open downloads",
+      "capability_id": "fs.open_known_folder",
+      "params": {"folder": "downloads"},
+      "description": "Open Downloads folder",
+      "examples": ["open downloads", "open desktop", "open documents", "open pictures"]
+    },
+    {
+      "phrase": "list files in downloads",
+      "capability_id": "fs.list",
+      "params": {"path": "downloads", "sort_by": "name"},
+      "description": "List and sort files in Downloads",
+      "examples": ["list files in downloads", "sort files in downloads by size"]
+    },
+    {
+      "phrase": "find duplicate files",
+      "capability_id": "fs.find_duplicates",
+      "params": {"path": "downloads"},
+      "description": "Scan Downloads for duplicate filenames",
+      "examples": ["search for duplicate filenames", "find duplicate files"]
+    },
+    {
+      "phrase": "show recent files",
+      "capability_id": "fs.recent_files",
+      "params": {"path": "documents"},
+      "description": "Locate recently modified files in Documents",
+      "examples": ["show recent files", "locate recently modified files"]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "workflows": [
+    {
+      "workflow_id": "system_health_snapshot",
+      "name": "System & Window Snapshot",
+      "description": "Report system metrics and currently open window processes",
+      "activation_phrases": ["system health snapshot"],
+      "steps": [
+        {
+          "capability_id": "sys.info",
+          "params": {"topic": "all"},
+          "description": "Collect Windows CPU, memory, and storage info"
+        },
+        {
+          "capability_id": "sys.processes",
+          "params": {},
+          "description": "List active window processes"
+        }
+      ]
+    }
+  ]
+}

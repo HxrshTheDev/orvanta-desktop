@@ -1,0 +1,88 @@
+# ==============================================================================
+# ORVANTA (orvanta-desktop) — Repository .gitignore (Root-Anchored)
+# Excludes build outputs, environments, secrets, personal data, and scratch files
+# while preserving all Python/Rust/React/OpenJarvis source, skills, configs & tests.
+# ==============================================================================
+
+# --- Environment & Credential Files ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
+/Data/Api.txt
+*.secret
+
+# --- Python Environments, Caches & Staging ---
+/.venv/
+/agent/.venv/
+/venv/
+/env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+/.pytest_cache/
+/agent/build/
+/agent/.cache/
+/agent/dist/
+
+# --- Node.js & Frontend Build ---
+node_modules/
+/app/frontend/node_modules/
+/app/frontend/dist/
+/app/frontend/*.tsbuildinfo
+
+# --- Unrelated Legacy Prototypes & Local Upstream Reference Clones ---
+/frontend/
+/research/
+
+# --- Rust / Tauri Build Outputs & Compiled Binaries ---
+/app/desktop/target/
+/app/desktop/gen/schemas/
+*.exe
+*.msi
+*.dll
+*.pdb
+
+# --- Portable Distribution Bundles & Installers ---
+/dist/
+*-setup.exe
+*.zip
+
+# --- Runtime User Data, Browser Profiles, Memory & Traces ---
+/browser_profile/
+/openjarvis_data/
+memory.db
+traces.db
+tasks.sqlite
+*.sqlite
+*.sqlite3
+*.db
+settings.json
+history.json
+recent_commands.json
+user_workflows.json
+
+# --- Audio Recordings, Logs & Downloaded AI Models ---
+*.wav
+*.mp3
+*.pcm
+*.ogg
+*.onnx
+*.bin
+*.gguf
+*.log
+*.jsonl
+
+# --- Developer Backups & Temporary Scratch ---
+/backups/
+/scratch/
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,34 @@
+{
+  "skill_id": "productivity",
+  "name": "Productivity & Workspaces",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "description": "Create quick notes, initialize project folders with READMEs, launch multi-app workspaces, and execute saved user routines.",
+  "activation_phrases": [
+    "create project folder",
+    "open workspace",
+    "open notepad and calculator"
+  ],
+  "required_capabilities": [
+    "productivity.quick_note",
+    "productivity.project_folder",
+    "productivity.open_apps",
+    "productivity.workspace",
+    "productivity.open_project_dir"
+  ],
+  "required_dependencies": [],
+  "permissions": [
+    "desktop:open",
+    "fs:write"
+  ],
+  "requires_confirmation": false,
+  "offline_available": true,
+  "supported_apps": [
+    "Notepad",
+    "Calculator",
+    "VS Code",
+    "File Explorer"
+  ],
+  "author": "Skydive",
+  "license": "Apache-2.0"
+}

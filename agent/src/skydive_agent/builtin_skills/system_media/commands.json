@@ -1,0 +1,32 @@
+{
+  "commands": [
+    {
+      "phrase": "show system information",
+      "capability_id": "sys.info",
+      "params": {"topic": "all"},
+      "description": "Show Windows OS, CPU, RAM, and storage info",
+      "examples": ["show system information", "show battery status", "show date and time"]
+    },
+    {
+      "phrase": "take screenshot",
+      "capability_id": "sys.screenshot",
+      "params": {"mode": "screen"},
+      "description": "Capture screen to Pictures/Skydive Screenshots",
+      "examples": ["take screenshot", "capture active window"]
+    },
+    {
+      "phrase": "volume up",
+      "capability_id": "sys.volume",
+      "params": {"action": "up", "steps": 2},
+      "description": "Increase Windows system volume",
+      "examples": ["volume up", "volume down", "mute audio"]
+    },
+    {
+      "phrase": "pause media",
+      "capability_id": "media.control",
+      "params": {"action": "play_pause"},
+      "description": "Toggle media play/pause",
+      "examples": ["pause media", "next track", "previous track"]
+    }
+  ]
+}

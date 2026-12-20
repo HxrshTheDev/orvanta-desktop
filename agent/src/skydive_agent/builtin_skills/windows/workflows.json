@@ -1,0 +1,22 @@
+{
+  "workflows": [
+    {
+      "workflow_id": "notepad_greeting",
+      "name": "Open Notepad and Type Hello",
+      "description": "Launch Notepad safely and type a greeting",
+      "activation_phrases": ["run notepad greeting"],
+      "steps": [
+        {
+          "capability_id": "app.open",
+          "params": {"app": "notepad"},
+          "description": "Launch Notepad"
+        },
+        {
+          "capability_id": "keyboard.type",
+          "params": {"text": "Hello from Skydive", "app": "notepad"},
+          "description": "Type greeting into Notepad"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "workflows": [
+    {
+      "workflow_id": "desk_utilities",
+      "name": "Launch Desk Utilities",
+      "description": "Open Notepad and Calculator for quick calculations and notes",
+      "activation_phrases": ["launch desk utilities"],
+      "steps": [
+        {
+          "capability_id": "productivity.open_apps",
+          "params": {"apps": ["notepad", "calculator"]},
+          "description": "Open Notepad and Calculator"
+        }
+      ]
+    }
+  ]
+}

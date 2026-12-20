@@ -1,0 +1,49 @@
+{
+  "skill_id": "browser",
+  "name": "Browser Navigation & Search",
+  "version": "1.0.0",
+  "schema_version": "1.0",
+  "description": "Navigate websites, search Google in Chrome/Edge/Firefox, manage tabs, bookmarks, downloads, and inspect safe page elements.",
+  "activation_phrases": [
+    "search in chrome",
+    "open website",
+    "new tab",
+    "refresh page"
+  ],
+  "required_capabilities": [
+    "browser.session_status",
+    "browser.attach",
+    "browser.launch_managed",
+    "browser.open_url",
+    "browser.search",
+    "browser.refresh",
+    "browser.back",
+    "browser.forward",
+    "browser.home",
+    "browser.new_tab",
+    "browser.close_tab",
+    "browser.next_tab",
+    "browser.prev_tab",
+    "browser.duplicate_tab",
+    "browser.bookmarks_view",
+    "browser.bookmark_add",
+    "browser.downloads_open",
+    "browser.open_first_result",
+    "browser.read_visible_text"
+  ],
+  "required_dependencies": [],
+  "permissions": [
+    "browser:launch",
+    "desktop:act",
+    "desktop:observe"
+  ],
+  "requires_confirmation": false,
+  "offline_available": false,
+  "supported_apps": [
+    "Google Chrome",
+    "Microsoft Edge",
+    "Mozilla Firefox"
+  ],
+  "author": "Skydive",
+  "license": "Apache-2.0"
+}

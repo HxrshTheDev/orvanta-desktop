@@ -1,0 +1,68 @@
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skydive-agent"
+version = "0.1.0"
+description = "Windows-first voice and screen computer-use AI agent brain (inspired by Open Skydive and Freefall)"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+  "mcp>=1.26.0,<2.0",
+  "pywin32>=308; sys_platform == 'win32'",
+  "annotated-types>=0.7.0",
+  "attrs>=25.0.0",
+  "click>=8.1.7",
+  "cryptography>=44.0.0",
+  "httpx>=0.28.0",
+  "httpx-sse>=0.4.0",
+  "jsonschema>=4.23.0",
+  "pydantic>=2.10.0",
+  "pydantic-settings>=2.7.0",
+  "pyjwt>=2.10.0",
+  "python-dotenv>=1.0.1",
+  "python-multipart>=0.0.20",
+  "sse-starlette>=2.2.0",
+  "starlette>=0.45.0",
+  "uvicorn>=0.34.0",
+  "anyio>=4.8.0",
+  "websockets>=14.0",
+  "python-socks>=2.6.0",
+  "msgpack>=1.1.0",
+  "pillow>=11.0.0",
+  "mss>=10.0.0",
+  "sounddevice>=0.5.1",
+  "comtypes>=1.4.8; sys_platform == 'win32'",
+]
+
+[project.optional-dependencies]
+local-stt = [
+  "onnx-asr>=0.7.0; python_version >= '3.12' and python_version < '3.14'",
+  "onnxruntime>=1.20.0; python_version >= '3.12' and python_version < '3.14'",
+  "numpy>=2.0.0; python_version >= '3.12' and python_version < '3.14'",
+]
+dev = [
+  "pytest>=8.3.0",
+  "pytest-asyncio>=0.25.0",
+]
+
+[project.scripts]
+skydive-brain = "skydive_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+skydive_agent = [
+  "tested_models.json",
+  "update_keys.json",
+  "model_picks.json",
+  "builtin_skills/*/*.json",
+  "builtin_skills/*/*.md",
+]
+openjarvis = ["LICENSE"]
+
+[tool.pytest.ini_options]
+testpaths = ["../tests"]
+addopts = "-q"
